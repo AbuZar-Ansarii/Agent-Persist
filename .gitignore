@@ -1,0 +1,13 @@
+__pycache__
+.env
+.venv
+
+.python-version
+Mohd Abuzar AI_ML_Resume.pdf
+
+Chat_DataBase.db
+chat_history.db
+memory.db
+testing.db
+token.json
+client_secrets.json
